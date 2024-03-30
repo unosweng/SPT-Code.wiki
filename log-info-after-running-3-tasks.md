@@ -1,3 +1,4 @@
+```
 [2024-03-30 15:48:31,698 | main.py | line 89] - DEBUG: COMMAND: main.py --do-pre-train --pre-train-tasks cap,mass,mng --batch-size 16 --eval-batch-size 32 --cuda-visible-devices 0 --fp16 --model-name pre_train --n-epoch 1 --n-epoch-pre-train 1 --remove-existing-saved-file pre_train:fine_tune --pre-train-subset-ratio 0.1 --parse-subset-ratio 0.1
 [2024-03-30 15:48:31,699 | main.py | line 97] - DEBUG: Configurations:
 +-----------------------------+--------------------------------------------------+
@@ -1437,3 +1438,5 @@ Mixed precision type: fp16
 [2024-03-30 16:00:58,708 | search.py | line 371] - INFO:   Batch size = 32
 [2024-03-30 16:01:00,116 | search.py | line 381] - INFO: {'test_mrr': 6.83526999316473e-05, 'test_num_queries': 110, 'test_num_codes': 404}
 [2024-03-30 16:01:00,116 | search.py | line 382] - INFO: Testing finished
+
+```
