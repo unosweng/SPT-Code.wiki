@@ -1,3 +1,4 @@
+[run.sh](https://github.com/unosweng/SPT-Code/blob/main/sources/run.sh)
 ```shell
 # Check if DATE is provided as a command-line argument
 if [ $# -ne 1 ]; then
